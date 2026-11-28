@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Rainbow Six Siege Cheat",
+  "vendor": "Ubisoft",
+  "build": "9.1.2",
+  "archive": {
+    "name": "R6_external_9.1.2.exe",
+    "size": "38 mb",
+    "password": "1bNwIgey1q",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
